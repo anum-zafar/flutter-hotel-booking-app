@@ -84,7 +84,25 @@ lib/
 
 ## 📸 Screenshots
 
-Screenshots will be added soon.
+| Login | Sign Up |
+|-------|---------|
+| ![](screenshots/login.jpeg) | ![](screenshots/signup.jpeg) |
+
+| Home | Room Details |
+|------|--------------|
+| ![](screenshots/home.jpeg) | ![](screenshots/room_details.jpeg) |
+
+| Booking | Payment Upload |
+|---------|----------------|
+| ![](screenshots/booking.jpeg) | ![](screenshots/payment_upload.jpeg) |
+
+| Profile | Manager Dashboard |
+|---------|-------------------|
+| ![](screenshots/profile.jpeg) | ![](screenshots/manager_dashboard.jpeg) |
+
+| Admin Dashboard |
+|-----------------|
+| ![](screenshots/admin_dashboard.jpeg) |
 
 ---
 
