@@ -107,7 +107,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
                 const SizedBox(height: 16),
                 const Text(
-                  'Hotel Booking',
+                  'StayEase',
                   style: TextStyle(
                     color: Colors.white,
                     fontSize: 28,

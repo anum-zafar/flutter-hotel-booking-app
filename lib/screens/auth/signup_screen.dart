@@ -91,7 +91,7 @@ class _SignupScreenState extends State<SignupScreen> {
                 ),
                 const SizedBox(height: 16),
                 const Text(
-                  'Hotel Booking',
+                  'StayEase',
                   style: TextStyle(
                     color: Colors.white,
                     fontSize: 28,

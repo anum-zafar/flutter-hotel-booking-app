@@ -45,7 +45,7 @@ class _HomeScreenState extends State<HomeScreen> {
             automaticallyImplyLeading: false,
             backgroundColor: const Color(0xFF1A5276),
             foregroundColor: Colors.white,
-            title: const Text('Hotel Booking'),
+            title: const Text('StayEase'),
             flexibleSpace: FlexibleSpaceBar(
               background: Container(
                 decoration: const BoxDecoration(

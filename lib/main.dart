@@ -11,7 +11,7 @@ void main() async {
   await dotenv.load(fileName: ".env");
   print(dotenv.env['SUPABASE_URL']);
   print(dotenv.env['SUPABASE_ANON_KEY']);
-  
+
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(
       statusBarColor: Colors.transparent,
@@ -36,7 +36,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
-      title: 'Hotel Booking',
+      title: 'StayEase',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
